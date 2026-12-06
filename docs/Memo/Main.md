@@ -214,6 +214,11 @@
         - UCS色度図 ~CIE1960とCIE1976によるUV空間~: [link](CG/Color/UCS1960_1976.md) 
             - UCS1960: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/UCS/CIE1960UCS.h)
             - UCS1976: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/UCS/CIE1976UCS.h)
+        
+        - CIE1931を近似する論文を読んだ: [link](CG/Color/Jcgt2013CMF.md) 
+            - Single Lobe CIE1931: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/JCGT/2013/CIE1931SingleLobe.h)
+            - Single Lobe CIE1964: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/JCGT/2013/CIE1964SingleLobe.h)
+            - Multi Lobe CIE1931: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/JCGT/2013/CIE1964SingleLobe.h)
 
     * Toon
         - MatCap: [link](CG/Toon/MatCap.md) 
