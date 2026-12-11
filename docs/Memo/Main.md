@@ -55,6 +55,10 @@
         [Impl](https://github.com/terraritto/Siv3DImplementZoo/tree/main/Renderer/App/UVTest/002) 
         [Movie](https://youtu.be/wFNU9X65dd8)
 
+        - ガウシアンスプラッティング: [link](CG/Basics/GaussianSplatting.md) 
+        [Impl](https://github.com/terraritto/Siv3DImplementZoo/blob/main/Renderer/App/GS/GSVertexApp.cpp) 
+        [movie](https://youtu.be/GjpH0YqK9Fs)
+
     * フィルタ
         - べイヤーフィルタ: [link](CG/Filter/BayarFilter.md) 
         [Impl](https://github.com/terraritto/Siv3DImplementZoo/blob/main/CV/BayarFilter.h) 
@@ -216,6 +220,7 @@
             - UCS1976: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/UCS/CIE1976UCS.h)
         
         - CIE1931を近似する論文を読んだ: [link](CG/Color/Jcgt2013CMF.md) 
+        [movie](https://youtu.be/gthENYHeKQc) 
             - Single Lobe CIE1931: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/JCGT/2013/CIE1931SingleLobe.h)
             - Single Lobe CIE1964: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/JCGT/2013/CIE1964SingleLobe.h)
             - Multi Lobe CIE1931: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/JCGT/2013/CIE1964SingleLobe.h)

@@ -6,11 +6,6 @@
     Impl: [link](https://github.com/terraritto/Siv3DImplementZoo/blob/main/Renderer/App/SurtherlandHodgemanApp.cpp) 
     movie: [link](https://youtu.be/ttAN5tCy8_8)
 
-* ガウシアンスプラッティング可視化  
-    ガウシアンスプラッティングを可視化していく、SH以外はできてるはず  
-    Impl: [link](https://github.com/terraritto/Siv3DImplementZoo/blob/main/Renderer/App/GS/GSVertexApp.cpp) 
-    movie: [link](https://youtu.be/GjpH0YqK9Fs)
-
 ### Light
 * Directional Light  
     EvaluateDirectional部分  
