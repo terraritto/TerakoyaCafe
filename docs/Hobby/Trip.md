@@ -41,7 +41,11 @@
 | 場所 | リンク |
 | :--- | :--- |
 | 高志の宿 高島屋 | [GoogleMap](https://maps.app.goo.gl/ZnzTSLjxNrPtrmUc7) |
+| 越後湯沢卵の湯 雪国の宿 高半 Takahan | [GoogleMap](https://maps.app.goo.gl/zhooPYuXFmfczFLN7) |
 | 道の駅 燕三条地場産センター | [GoogleMap](https://maps.app.goo.gl/oDuNXnkQxvGsn6Rw5) |
+| 湯沢町 歴史民俗資料館 雪国館 | [GoogleMap](https://maps.app.goo.gl/c6yTz8R43oiSzidt6) |
+| 弥生饅頭 | [GoogleMap](https://maps.app.goo.gl/uy8fSVZtxvUwk5eF9) |
+| ぽんしゅ館 越後湯沢驛店 | [GoogleMap](https://maps.app.goo.gl/2xUBVxLjxs14Uiee7) |
 | らーめん勝 燕三条店 | [GoogleMap](https://maps.app.goo.gl/EBZd8aJEdCRvKNdLA) |
 
 ## 福島

@@ -60,3 +60,9 @@
 
 ## 浅虫夕凪
 ![onsen_00014_0001](img/onsen_0014_0001.jpg)  
+
+## 越後湯沢かすみ  
+![onsen_00015_0001](img/onsen_0015_0001.jpeg)  
+![onsen_00015_0002](img/onsen_0015_0002.jpeg)  
+![onsen_00015_0003](img/onsen_0015_0003.jpeg)  
+![onsen_00015_0004](img/onsen_0015_0004.jpeg)  
