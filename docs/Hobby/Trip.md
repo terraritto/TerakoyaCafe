@@ -264,7 +264,6 @@
 | 松屋 上野店 | [GoogleMap](https://maps.app.goo.gl/hEr6qhhSRzecFUr38) |
 | HUB秋葉原店 | [GoogleMap](https://maps.app.goo.gl/XRfFraCQoqpU5e3D9) |
 | 鉄板焼 かもめ食堂 ヨドバシAkiba店 | [GoogleMap](https://maps.app.goo.gl/ZH2pXNDvnZ68g1XK8) |
-| お多幸 新宿店 | [GoogleMap](https://maps.app.goo.gl/7La9ak7xAKwCWWPS6) |
 | PARKLIFE CAFE & RESTAURANT | [GoogleMap](https://maps.app.goo.gl/gy9y6zwyCeqpKWX17) |
 | 夢二カフェ 港や | [GoogleMap](https://maps.app.goo.gl/jnwPUK6mUDDaebcYA) |
 | どまん中 | [GoogleMap](https://maps.app.goo.gl/qiS9TQBTzWZujGmk6) |
@@ -276,6 +275,8 @@
 | 日本酒原価酒蔵 新宿総本店 | [GoogleMap](https://maps.app.goo.gl/CybeWWRATrGVtMLD8) |
 | 魚三四味家 すみよし 西武新宿 | [GoogleMap](https://maps.app.goo.gl/PwqMM4GkNzHLeifm6) |
 | 赤から新宿西口店 | [GoogleMap](https://maps.app.goo.gl/64ybZYBQxeSNG1119) |
+| お多幸 新宿店 | [GoogleMap](https://maps.app.goo.gl/7La9ak7xAKwCWWPS6) |
+| 新宿 今井屋本店 | [GoogleMap](https://maps.app.goo.gl/baH9vQahBrXAAqy68) |
 | ビヤホールライオン 銀座七丁目店 | [GoogleMap](https://maps.app.goo.gl/b9ZCodj1vbKLYtnh6) |
 | 福とほまれ（福井アンテナショップ） | [GoogleMap](https://maps.app.goo.gl/c81f26WUSnNqVPFP6) |
 | ドトールコーヒーショップ 浅草橋南店 | [GoogleMap](https://maps.app.goo.gl/Nkv7aqbZMv8NXht28) |
