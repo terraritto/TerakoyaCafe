@@ -204,6 +204,9 @@
             - Graph: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/CIE1964/CIE1964XYZGraph.h)
             - ColorSystem: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/CIE1964/CIE1964ColorSystem.h)
 
+        - CIE2006 LMSについて: [link](CG/Color/CIE2006LMS.md) 
+        [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/CIE2006/CIE2006LMS.h)
+
         - 黒体への道 その1: シュテファン＝ボルツマンの法則: [link](CG/Color/StefanBoltzmann.md) 
         [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/BlackBody/StefanBoltzmannGraph.h)
         - 黒体への道 その2: キルヒホッフの法則(放射): [link](CG/Color/KirchhoffLaw.md)  
@@ -224,6 +227,13 @@
             - Single Lobe CIE1931: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/JCGT/2013/CIE1931SingleLobe.h)
             - Single Lobe CIE1964: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/JCGT/2013/CIE1964SingleLobe.h)
             - Multi Lobe CIE1931: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/JCGT/2013/CIE1964SingleLobe.h)
+        
+        - CIE1931を近似する論文を読んだ Part.2: [link](CG/Color/Jcgt2025.md)
+            - 欠点その1: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/JCGT/2025/WymanDisadvantage_01.h)
+            - 欠点その2: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/JCGT/2025/WymanDisadvantage_02.h)
+            - CIE1931 4Bell近似: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/JCGT/2025/CIE1931_4Bell.h)
+            - CIE1931 5Bell近似: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/JCGT/2025/CIE1931_5Bell.h)
+            - CIE2006のBell近似: [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/JCGT/2025/CIE2006_Bell.h)
 
     * Toon
         - MatCap: [link](CG/Toon/MatCap.md) 

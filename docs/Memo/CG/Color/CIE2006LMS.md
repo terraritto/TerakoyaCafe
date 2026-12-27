@@ -1,4 +1,4 @@
-# CIE2006 XYZについて  
+# CIE2006 LMSについて  
 ちょうど読んでた論文[^1]で出てきたので、ついでにメモ.  
 これは公式の説明[^2]が分かりやすいかもしれない.  
 データが少ないので、とりあえずこれを読んでみる.  
@@ -25,9 +25,21 @@ CIE1931には問題[^3]があって、
 * 年齢: 20\~80歳
 * 角度: 1\~10°
 
-をパラメータとしてCMFを計算可能にした.  
+をパラメータとしてLMSを計算可能にした.  
 さて、ということで実際に描画をしてみよう.  
+データは先ほどのCIEのところ[^2]にあるので、こちらを使用する.  
+また、データは2°と10°があるけど、2度の方を使用.  
+どちらのデータにも何故かNaNが入ってるので、ここに関しては0にしておく.  
+てか、なんでNaNが入ってるんだろう...  
+そして、Smith&Pokornyの描画と同じ方式[^4]で描画をしてみたのが以下.  
+
+![CIE2006LMS](Image/CIE2006LMS_01.webp)  
+
+うん、いい感じ.  
+ちょっとこっちの方が尖ってる感じはする.  
+次はこれをXYZにしようという試みになるが、それはCIE2015となる...  
 
 [^1]: [CIE1931を近似する論文を読んだ Part.2](./Jcgt2025.md)  
 [^2]: [Fundamental chromaticity diagram with physiological axes - Part 1](https://cie.co.at/publications/fundamental-chromaticity-diagram-physiological-axes-part-1)  
 [^3]: [等色関数の個人差による色の見え方の問題](https://annex.jsap.or.jp/photonics/kogaku/public/34-06-sougou1.pdf)  
+[^4]: [三色説と分光感度グラフ](./SmithPokorny.md)
