@@ -11,6 +11,9 @@
 * ラインダール暗号
 * 一般数体ふるい法
 
+## 色空間
+* MacLeod–Boynton色度図（MB色度図）
+
 ## 調べたときの奴  
 * Liang–Barsky algorithm
 * Nicholl–Lee–Nicholl algorithm

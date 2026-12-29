@@ -207,6 +207,9 @@
         - CIE2006 LMSについて: [link](CG/Color/CIE2006LMS.md) 
         [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/CIE2006/CIE2006LMS.h)
 
+        - CIE2015 XYZについて: [link](CG/Color/CIE2015XYZ.md) 
+        [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/CIE2015/CIE2015XYZ.h)
+
         - 黒体への道 その1: シュテファン＝ボルツマンの法則: [link](CG/Color/StefanBoltzmann.md) 
         [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/BlackBody/StefanBoltzmannGraph.h)
         - 黒体への道 その2: キルヒホッフの法則(放射): [link](CG/Color/KirchhoffLaw.md)  
