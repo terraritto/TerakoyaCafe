@@ -251,6 +251,9 @@
         - XToon: [link](CG/Toon/XToon.md) 
         [Impl](https://github.com/terraritto/CGImplForDX12/tree/main/XToon)
 
+        - StyleBlit: [link](CG/Toon/StyleBlit.md) 
+        [Impl](https://github.com/terraritto/Siv3DImplementZoo/tree/main/CG/StyleBlit)
+
     * Paper
         - Lumoを実装してみる: [link](CG/Paper/Lumo.md) 
         [Impl](https://github.com/terraritto/RecalculateNormalNPR/tree/main/Lumo)
