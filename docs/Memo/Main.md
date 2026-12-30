@@ -71,6 +71,9 @@
         - GuidedFilter: [link](CG/Filter/GuidedFilter.md) 
         [Impl](https://github.com/terraritto/Siv3DImplementZoo/blob/main/CV/GuidedFilter.h)
 
+        - Fast Guided Filter: [link](CG/Filter/FastGuidedFilter.md) 
+        [Impl]()
+
         - Kuwaharaフィルタ: [link](CG/Filter/KuwaharaFilter.md) 
         [Impl](https://github.com/terraritto/Siv3DImplementZoo/blob/main/CV/KuwaharaFilter.h) 
         [movie](https://youtu.be/po2Lr4QWV3E)
