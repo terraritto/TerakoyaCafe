@@ -309,6 +309,9 @@
         - バイキュービック補間: [link](CV/Interpolate/BiCubicInterpolation.md)
             - Sincとの比較: [Impl](https://github.com/terraritto/ImageInterpolateForSiv3D/blob/main/SincComparison.h) 
             - 実際の補間: [Impl](https://github.com/terraritto/ImageInterpolateForSiv3D/blob/main/BiCubic.h)
+        - Lanczos補間: [link](CV/Interpolate/LanczosInterpolation.md)
+            - Lanczos窓: [link](https://github.com/terraritto/ImageInterpolateForSiv3D/blob/main/LanczosWindow.h)
+            - 実際の補間: [link](https://github.com/terraritto/ImageInterpolateForSiv3D/blob/main/Lanczos.h)
 
 * Math
     * Pi
