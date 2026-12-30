@@ -177,6 +177,10 @@
         [Impl](https://github.com/terraritto/Siv3DImplementZoo/blob/main/CG/DiskTrace.h) 
         [movie](https://youtu.be/deryOZpNaec)
 
+    * Procedural
+        - チェッカーボード: [link](./CG/Procedural/CheckerBoard.md)
+        [Impl](https://github.com/terraritto/RayTracerForSiv3D/blob/main/Render/Simple/RendererChecker.cpp)
+
     * 色
         - Brutonのアルゴリズム: [link](CG/Color/BrutonWavelength.md) 
         [Impl](https://github.com/terraritto/ColorForSiv3D/blob/main/Graph/BrutonWaveLength.h)
