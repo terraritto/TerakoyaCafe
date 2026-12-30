@@ -333,6 +333,10 @@
         - エラトステネスの篩: [link](Math/Prime/EratosthenesSieve.md) 
         [Impl](https://github.com/terraritto/Siv3DImplementZoo/blob/main/Numerical/Prime/EratosthenesSieve.h)
 
+    * 認証
+        - Luhnアルゴリズム: [link](Math/Certification/Luhn.md) 
+        [Impl](https://github.com/terraritto/CertificationTest/blob/main/Luhn.h)
+
 * PseudoRand
     - 線形合同法: [link](PseudoRand/LCG.md)  
         - RANDU: [Impl](https://github.com/terraritto/Siv3DImplementZoo/blob/main/CG/Pseudo/RANDUSample.h)
