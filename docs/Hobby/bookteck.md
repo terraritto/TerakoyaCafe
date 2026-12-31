@@ -32,6 +32,7 @@
 | The Modern Vulkan Cookbook |||
 | Mastering Graphics Programming with Vulkan |||
 | WebGL Gems | ✅ ||
+| WebGL Insights 日本語版 |||
 | Computer Graphics From Scratch |||
 | CG和書 |||
 | CG Magic:レンダリング | ✅ | ラジオシティ法<br>分散レイトレーシング<br>拡散レイトレーシング<br>双方向パストレーシング<br>metropolis light transport<br>層化サンプリング<br>QMCサンプリング<br>irradiance caching<br>irradiance gradient<br>kd-tree<br>レイキャスティング法<br>adaptive ray sampling<br>marching cube<br>participating media<br>henyey-Greenstein<br>Volume Rendering Equation<br>ray marching<br>Adaptive Ray Marching<br>Volume Photon mapping<br>deep shadow map<br>bssrdf<br>single scattering<br>multi scattering<br>ダイポールモデル<br>TranslucentMaterial<br>マルチポールモデル<br>マルチレイヤーモデル<br>lucas-kanade法<br>depth from stereo<br>light field<br>~~XYZ色空間~~<br>Luv色空間<br>LogLuv<br>IBL<br>環境マップによるIBL<br>k-means<br>pre filtering<br>irradiance enviroment map<br>Ambient Occlusion Map<br>schlick model<br>Ashikhmin & Shirley model<br>He & Torrance Model<br>Oren-Nayar Model<br>Lafortune Model<br>BTF<br>SVD/PCA<br>PRT<br>wavelet変換 |
@@ -289,7 +290,6 @@
 | Game Engine Gems 3 |
 | Introduction To 3D Game Programming With Direct X 12 |
 | Essential Mathematics for Games and Interactive Applications |
-| WebGL Insights 日本語版 |
 | OpenGL Superbible: Comprehensive Tutorial and Reference |
 | 初めてのThree.js 第2版 ―WebGLのためのJavaScript 3Dライブラリ |
 | Three.js Cookbook |
