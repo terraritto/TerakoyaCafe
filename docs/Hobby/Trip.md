@@ -426,6 +426,7 @@
 | 道の駅 かわもと | [GoogleMap](https://maps.app.goo.gl/VjwodnaYHUHj1n4Y7) |
 | 加須市 樋遣川コミュニティセンター | [GoogleMap](https://maps.app.goo.gl/SJ3wtrpJBVqSgtAk6) |
 | 羽生市 市民プラザ | [GoogleMap](https://maps.app.goo.gl/SGQStL6NvFrWNxYE6) |
+| 小さな旅川越温泉 | [GoogleMap](https://maps.app.goo.gl/8afy4Ha9HC81gcfz5) |
 | BurgerCafe honohono | [GoogleMap](https://maps.app.goo.gl/9k9sXBkXo3RZHUsG8) |
 | スターバックス コーヒー 西武本川越駅店 | [GoogleMap](https://maps.app.goo.gl/NK5LeXwzjcHvrzUw5) |
 | ドトールコーヒーショップ 川越店 | [GoogleMap](https://maps.app.goo.gl/9Q4SFcuLrhHP4YTy8) |
@@ -438,7 +439,11 @@
 | 囲坊主 | [GoogleMap](https://maps.app.goo.gl/ktoDagEDJTEA4dUd7) |
 | そば御膳 むさしや | [GoogleMap](https://maps.app.goo.gl/1T7swtvC4aoEjfJF7) |
 | Coide | [GoogleMap](https://maps.app.goo.gl/wuRVv5Btzdgw24qH8) |
+| 松屋 川越西口店 | [GoogleMap](https://maps.app.goo.gl/th14x9s5dwo2wZaq9) |
 | 松のや 川越西口店 | [GoogleMap](https://maps.app.goo.gl/vejqExc8vLKvxpKA9) |
+| 煉火亭川越店 | [GoogleMap](https://maps.app.goo.gl/uB8Hy6r5mycpBjZM8) |
+| バーガーキング 川越クレアモール店 | [GoogleMap](https://maps.app.goo.gl/rVznGUeAYBxMPDVWA) |
+| 蔵ふと 本店 | [GoogleMap](https://maps.app.goo.gl/At1TN8CJoG5B21xr5) |
 | 蕎麦懐石さくら荘 | [GoogleMap](https://maps.app.goo.gl/zBkXgGseKVG6osGa9) |
 | TENOHA東松山 | [GoogleMap](https://maps.app.goo.gl/KYjvi6zjkc6R3Q5Q9) |
 | 古代蓮うどん店 | [GoogleMap](https://maps.app.goo.gl/xQVUjYrhMHP9byG78) |

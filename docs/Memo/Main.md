@@ -494,6 +494,10 @@
 
         - 無限の分散: [link](RL/Sutton/Ex05/InfinityVariance.md) 
         [Impl](https://github.com/terraritto/SuttonRLForSiv3D/blob/main/Exp_05/05_04_InfiniteVariance.h)
+    
+    * 6章
+        - TD学習とランダムウォーク: [link](RL/Sutton/Ex06/RandomWalk.md) 
+        [Impl](https://github.com/terraritto/SuttonRLForSiv3D/blob/main/Exp_06/RandomWalkState.h)
 
 * DLFS
     * 2章

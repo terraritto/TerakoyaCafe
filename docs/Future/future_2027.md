@@ -98,3 +98,8 @@
 | 達成 |
 | :--- |
 |  |
+
+## 時間があったら
+* RestirPTやってみたい
+* Strand Hairやってみたい
+* Neural Renderingやってみたい
