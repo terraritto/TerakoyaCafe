@@ -499,6 +499,9 @@
         - TD学習とランダムウォーク: [link](RL/Sutton/Ex06/RandomWalk.md) 
         [Impl](https://github.com/terraritto/SuttonRLForSiv3D/blob/main/Exp_06/RandomWalkState.h)
 
+        - TD学習とランダムウォークのバッチ更新: [link](RL/Sutton/Ex06/RandomWalkBatch.md) 
+        [Impl](https://github.com/terraritto/SuttonRLForSiv3D/blob/main/Exp_06/RandomWalkBatch.h)
+
 * DLFS
     * 2章
         - AND Gate: [link](DLFS/02/AndGate.md) 
